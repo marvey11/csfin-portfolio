@@ -1396,11 +1396,6 @@
   dependencies:
     "@jest/types" "30.5.1"
 
-"@jest/diff-sequences@30.0.1":
-  version "30.0.1"
-  resolved "https://registry.yarnpkg.com/@jest/diff-sequences/-/diff-sequences-30.0.1.tgz#0ededeae4d071f5c8ffe3678d15f3a1be09156be"
-  integrity sha512-n5H8QLDJ47QqbCNn5SuFjCRDrOLEZ0h8vAHCK5RL9Ls7Xa8AQLa/YxAc9UjFqoEDM48muwtBGjtMY5cr0PLDCw==
-
 "@jest/diff-sequences@30.3.0":
   version "30.3.0"
   resolved "https://registry.yarnpkg.com/@jest/diff-sequences/-/diff-sequences-30.3.0.tgz#25b0818d3d83f00b9c7b04e069b8810f9014b143"
@@ -1752,10 +1747,10 @@
     "@node-rs/xxhash-win32-ia32-msvc" "1.7.7"
     "@node-rs/xxhash-win32-x64-msvc" "1.7.7"
 
-"@nx/devkit@24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/devkit/-/devkit-24.0.7.tgz#20f5e12c9ffe86bb60f3ac5dc6becdde51c246ad"
-  integrity sha512-HH9IguvOgsICb1S5pxjjmt/qTwZDjAnaNE2o6VMuke0EY4mPVtYH/eYYsp2RJ0akNqEA4FwZ3wuWxINZu2775g==
+"@nx/devkit@24.1.0":
+  version "24.1.0"
+  resolved "https://registry.yarnpkg.com/@nx/devkit/-/devkit-24.1.0.tgz#e6c2be1b9eed89c7218cbc94a071a350623c4ede"
+  integrity sha512-PTKU2Er+++6KBcNe6+RWUt/FYs6snrxRW/k8pPIv3dl6Lrp2eObdRjnq1r5zjvsjDvDJ/CYDesQ4hPgSnk9mQg==
   dependencies:
     ejs "5.0.1"
     minimatch "11.0.8"
@@ -1763,36 +1758,36 @@
     tslib "^2.3.0"
     yargs-parser "21.1.1"
 
-"@nx/docker@24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/docker/-/docker-24.0.7.tgz#5934648102d123237a5d2a24279cd0e262a16362"
-  integrity sha512-ZVO6fHbob9BwoSHQjvHjIJSzon6NUccPoNXv0dFR3sXsmlDIpidr3bLXV2KQTDJDgd/SfhUV5Dbpp96vcLsWgQ==
+"@nx/docker@24.1.0":
+  version "24.1.0"
+  resolved "https://registry.yarnpkg.com/@nx/docker/-/docker-24.1.0.tgz#8e12a0bc622bfa06b7130d20f795310641757da7"
+  integrity sha512-WNiYKeUt1TfA6ItoKhE2ZHpNsLZiJvuK+98EpArvdRyJ/A1EoN8BryL0x9WTLnHGbZxtz4+auQlnInWwwEYaRQ==
   dependencies:
-    "@nx/devkit" "24.0.7"
+    "@nx/devkit" "24.1.0"
     tslib "^2.3.0"
 
-"@nx/esbuild@^24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/esbuild/-/esbuild-24.0.7.tgz#adff5df462dcb1741f54625f41cdee70687349bd"
-  integrity sha512-DT91JBQJB57F5E+eTzoAI9wFYs/OZV3/Y8iqoX5AWuaoMGJ4DY9AwSb1/iE5htk+E0cArRNsjF4xpesQLioo4Q==
+"@nx/esbuild@^24.1.0":
+  version "24.1.0"
+  resolved "https://registry.yarnpkg.com/@nx/esbuild/-/esbuild-24.1.0.tgz#0ad84bbb150067153594441cd17aaf2beab91133"
+  integrity sha512-TVBDrgGKljHP2yKL6qlkExFSlVCxiHAwrpwAN1yi36aUD20oG8T3He2I6zYxTgG5IWtUF0ra7QhNwbE9JK7cgQ==
   dependencies:
-    "@nx/devkit" "24.0.7"
-    "@nx/js" "24.0.7"
+    "@nx/devkit" "24.1.0"
+    "@nx/js" "24.1.0"
     picocolors "^1.1.0"
     tinyglobby "^0.2.12"
     tsconfig-paths "^4.1.2"
     tslib "^2.3.0"
 
-"@nx/eslint-plugin@^24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/eslint-plugin/-/eslint-plugin-24.0.7.tgz#0f8d8a9891226cbe910dc08b20ff9a689be0402d"
-  integrity sha512-P/UwrhHNrtJcL1Gx3buz01ba00YPd8tul/tCRh+7FN+Ck0BNdb/hFRbkyx54pPpgNwoe1/dhIVfqof7txh5cCw==
+"@nx/eslint-plugin@^24.1.0":
+  version "24.1.0"
+  resolved "https://registry.yarnpkg.com/@nx/eslint-plugin/-/eslint-plugin-24.1.0.tgz#c1da1bcd48ab281ffc8c178f1da8e161c45b0f85"
+  integrity sha512-SisjLrL8eV9dP+nc1KPtHHqkwbDT69xQYNvScx1YM4T/15nzf7SVAd6ooVmuOzTxct39MS5MwPnWPsfGv+6QIw==
   dependencies:
-    "@nx/devkit" "24.0.7"
-    "@nx/js" "24.0.7"
+    "@nx/devkit" "24.1.0"
+    "@nx/js" "24.1.0"
     "@phenomnomnominal/tsquery" "~6.2.0"
-    "@typescript-eslint/type-utils" "^8.0.0"
-    "@typescript-eslint/utils" "^8.0.0"
+    "@typescript-eslint/type-utils" "^8.58.0"
+    "@typescript-eslint/utils" "8.73.0"
     confusing-browser-globals "^1.0.9"
     globals "^17.0.0"
     jsonc-eslint-parser "^2.1.0"
@@ -1800,24 +1795,24 @@
     semver "^7.6.3"
     tslib "^2.3.0"
 
-"@nx/eslint@24.0.7", "@nx/eslint@^24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/eslint/-/eslint-24.0.7.tgz#06475018229c6c4c8b40812be1446e96b9309a50"
-  integrity sha512-IjYZQRxeNxVyfBvbGfJZHQmADdfmUTprBMq5N/qqoDuubdQFbSg+bGHX+OYLEJQYWQt4GHVk0wKBrxeVSNSTOA==
+"@nx/eslint@24.1.0", "@nx/eslint@^24.1.0":
+  version "24.1.0"
+  resolved "https://registry.yarnpkg.com/@nx/eslint/-/eslint-24.1.0.tgz#f085f278c4266cb3a7dc5f9d7e50c0ebe7537c49"
+  integrity sha512-EF4iMPOt+kJNIGGEgatNlY03T23+2EqwqXiPYBBuv/Ho2JQzo+AGr8DMGIzW00IwcY7zlo2mscDcaMLaplxSLg==
   dependencies:
-    "@nx/devkit" "24.0.7"
-    "@nx/js" "24.0.7"
+    "@nx/devkit" "24.1.0"
+    "@nx/js" "24.1.0"
     semver "^7.6.3"
     tslib "^2.3.0"
     typescript "~6.0.3"
 
-"@nx/jest@24.0.7", "@nx/jest@^24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/jest/-/jest-24.0.7.tgz#8469f3ca99f3ac480467683cb6fbb7559c530485"
-  integrity sha512-l2Na6sTKMoxJDA3V5fjZnqHL7W86kBjv4DW0lZOs8/k02i1NvttuOkL84Bi1GxvoIqVYhmYTLWnihnQvkQkLHA==
+"@nx/jest@24.1.0", "@nx/jest@^24.1.0":
+  version "24.1.0"
+  resolved "https://registry.yarnpkg.com/@nx/jest/-/jest-24.1.0.tgz#4514fd20e06d4467d3691b6edaf15731f80a5024"
+  integrity sha512-7J4T5emjqtvCIcV4YGgAm4xgCh9eNtvDmEliZ/JA450i6JAjFedfIVw/wbRDIgMKyyP5MIiq8dWSH0NjX2myHg==
   dependencies:
-    "@nx/devkit" "24.0.7"
-    "@nx/js" "24.0.7"
+    "@nx/devkit" "24.1.0"
+    "@nx/js" "24.1.0"
     "@phenomnomnominal/tsquery" "~6.2.0"
     identity-obj-proxy "3.0.0"
     jest-config "^30.0.2"
@@ -1830,10 +1825,10 @@
     tslib "^2.3.0"
     yargs-parser "21.1.1"
 
-"@nx/js@24.0.7", "@nx/js@^24.0.2":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/js/-/js-24.0.7.tgz#84e5f4cffc5450db5bc25a14efb15f14473a7653"
-  integrity sha512-C3NF0TmNMtSKOTnBLQGon+vsZUlAWVEvTYPxeMz3UG+iG1hQAWhqOFeUlvuz959f5YQwAy+YgFYGyKOPyuGfMg==
+"@nx/js@24.1.0", "@nx/js@^24.0.2":
+  version "24.1.0"
+  resolved "https://registry.yarnpkg.com/@nx/js/-/js-24.1.0.tgz#bcc2503d621a2f1444af6b3803afe5673b68ebc7"
+  integrity sha512-erojuYFpMwNdvm9lvqb/YwmSPf9U7i095m7ESKVQELXFExauINXkCxdln4hbAPlLUmhqYlllojuCz60RI5p3pQ==
   dependencies:
     "@babel/core" "^7.29.6"
     "@babel/plugin-proposal-decorators" "^7.22.7"
@@ -1845,8 +1840,8 @@
     "@babel/preset-env" "^7.23.2"
     "@babel/preset-typescript" "^7.22.5"
     "@babel/runtime" "^7.22.6"
-    "@nx/devkit" "24.0.7"
-    "@nx/workspace" "24.0.7"
+    "@nx/devkit" "24.1.0"
+    "@nx/workspace" "24.1.0"
     "@zkochan/js-yaml" "0.0.7"
     babel-plugin-const-enum "^1.0.1"
     babel-plugin-macros "^3.1.0"
@@ -1865,130 +1860,80 @@
     tinyglobby "^0.2.12"
     tslib "^2.3.0"
 
-"@nx/node@^24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/node/-/node-24.0.7.tgz#878ace8a3048df86f198ad601decb3553ac60c7c"
-  integrity sha512-y1B92NSveGsY/WRgoRdFLtmAJQ8tQM9zSQXWQxryYvsO0N6xIAHrqmqeuHhYFT5yM9DdLsm7OAlQIC/wPo4rVg==
+"@nx/node@^24.1.0":
+  version "24.1.0"
+  resolved "https://registry.yarnpkg.com/@nx/node/-/node-24.1.0.tgz#a1448c50cce8d524d3f6972b94d4822446267f13"
+  integrity sha512-npuvGfJNZViy+lL0yBlUxqyJ/Yh/NDbyo+YusgvQyRBuoRLD85b+Ks2q8G6oUyFQEFrLImW/LtnxaLcngTmB7g==
   dependencies:
-    "@nx/devkit" "24.0.7"
-    "@nx/docker" "24.0.7"
-    "@nx/eslint" "24.0.7"
-    "@nx/jest" "24.0.7"
-    "@nx/js" "24.0.7"
+    "@nx/devkit" "24.1.0"
+    "@nx/docker" "24.1.0"
+    "@nx/eslint" "24.1.0"
+    "@nx/jest" "24.1.0"
+    "@nx/js" "24.1.0"
     kill-port "^1.6.1"
     semver "^7.6.3"
     tcp-port-used "^1.0.2"
     tslib "^2.3.0"
-
-"@nx/nx-darwin-arm64@24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/nx-darwin-arm64/-/nx-darwin-arm64-24.0.7.tgz#7f5e35c6610c4db470bbc9fa07bcd9a8a1705e76"
-  integrity sha512-nB+Knjik0yEd+FtuVXbW5hqhdS587DUR+Am+mtG5Nxy5LPMPnBbc+IUZG9C+cH4J4efkaRafedCmimkPrxvKOw==
 
 "@nx/nx-darwin-arm64@24.1.0":
   version "24.1.0"
   resolved "https://registry.yarnpkg.com/@nx/nx-darwin-arm64/-/nx-darwin-arm64-24.1.0.tgz#357ca79047e1a4582fd2e1dbd9e62f0b36abc83f"
   integrity sha512-JDi/w0zkRN/Tid3A0KskK4wjdQEO5yDaii+V0aiZ95KjJxc81lGjRA/bAoplq7/ibEQW34FgijSHvYTeGtIsqA==
 
-"@nx/nx-darwin-x64@24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/nx-darwin-x64/-/nx-darwin-x64-24.0.7.tgz#b2c23d01f97466425fae1539c518ccfac6ed7cbe"
-  integrity sha512-/W0BE2h7ki2STmDLGQURSYCGOQpSmJaQ+z0rntJcrHosLarlEiaPk6WGyKKPH4zP8npH6W2HW/tlplEsDzrZYw==
-
 "@nx/nx-darwin-x64@24.1.0":
   version "24.1.0"
   resolved "https://registry.yarnpkg.com/@nx/nx-darwin-x64/-/nx-darwin-x64-24.1.0.tgz#2bb7efaaa06a1109e63f1c29456d0c7883b59f72"
   integrity sha512-gwF1/uhwpkqUNSyZMfDVodHA8NAoE7mnrSCxei/FWTOBx1d+dGp+UnMNV2avJyFL+jpWYxtrkzXwz+tYn/7mgg==
-
-"@nx/nx-freebsd-x64@24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/nx-freebsd-x64/-/nx-freebsd-x64-24.0.7.tgz#71bfdbb21e1fbef0e81ae9e628ccd9d9884837b0"
-  integrity sha512-XrOTtAhq/9hV8snWlnqtOld4Xf9wYjHZki1htkeQ43X1NLsvhUmGxLPuZvDyfdYNvYzHcUFzSFhtMYt/+Pp1YQ==
 
 "@nx/nx-freebsd-x64@24.1.0":
   version "24.1.0"
   resolved "https://registry.yarnpkg.com/@nx/nx-freebsd-x64/-/nx-freebsd-x64-24.1.0.tgz#030ce14a90584a26adafa597d45125448e702f65"
   integrity sha512-0CSJ0fC/cFrJZ4/tdnn/V0nmwtJPdDGGXUDGBltsUFdSyYTjEpkhJ8SRNf3LP3zRCa/ol4/s/hxKXynv/18nhw==
 
-"@nx/nx-linux-arm-gnueabihf@24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/nx-linux-arm-gnueabihf/-/nx-linux-arm-gnueabihf-24.0.7.tgz#ae4d254c6c6748ba596229ca9f505e7453138590"
-  integrity sha512-W2Th0g15hyFb5GkilqhfBTl+zt9DDNntgDspr5etwd3FfnOulgoH+0r4kP1RnyxLwFd3miG7zjjAKP3jOByr4Q==
-
 "@nx/nx-linux-arm-gnueabihf@24.1.0":
   version "24.1.0"
   resolved "https://registry.yarnpkg.com/@nx/nx-linux-arm-gnueabihf/-/nx-linux-arm-gnueabihf-24.1.0.tgz#61236968c2dc72b15883f1a6b5fda707d418535e"
   integrity sha512-jcVUQHQgc3zsr0iIDz8B3BqdywPsg0uatHi3bIw0QnBmc/HMCXpTVaqwYCJ+8Gxl3hI/PQW3SGYbG8JyNGXlYg==
-
-"@nx/nx-linux-arm64-gnu@24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/nx-linux-arm64-gnu/-/nx-linux-arm64-gnu-24.0.7.tgz#ac06fdf1f501330a92ab708c579846b6e15aa104"
-  integrity sha512-EUcJ42rUYJv95pNZYiROS04FWFeeO2agG78OTZZHdAqpO3gVtM2zGwuJCthBljkMPAsiwI+HZVnt06zCBSG9OQ==
 
 "@nx/nx-linux-arm64-gnu@24.1.0":
   version "24.1.0"
   resolved "https://registry.yarnpkg.com/@nx/nx-linux-arm64-gnu/-/nx-linux-arm64-gnu-24.1.0.tgz#d63b0dddda7665925f3966fe447d1c8e6919bebc"
   integrity sha512-B+2JGcOQMSaFbg0khc6DGheUpk2GLjgORMOO07Pxzg/zykHxpf39LdsR23ms7rI3f+1LCU1sg7mSiXW8E7TIvw==
 
-"@nx/nx-linux-arm64-musl@24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/nx-linux-arm64-musl/-/nx-linux-arm64-musl-24.0.7.tgz#7ac3174e836250c2057da074a7101f487f0a2284"
-  integrity sha512-cm0OX4nouq1e1qLtF7BvKJFC1WCvLgLAUT7L9PViTirMUuNvMQqm1I15p/s7R7M3RfXd6En3uX1MjVX2wf3dPA==
-
 "@nx/nx-linux-arm64-musl@24.1.0":
   version "24.1.0"
   resolved "https://registry.yarnpkg.com/@nx/nx-linux-arm64-musl/-/nx-linux-arm64-musl-24.1.0.tgz#0c71af798ddd9f4467cca5bfe832fcf99ad77bc3"
   integrity sha512-5fiCp/+0Cza6Qw2iY9wtpiVPoKRrWoAg5x/srsdzCmZ/ZSEqipcJxsH+op0CpyjEvRNxB4D5Dc9eXAHHBIXxyQ==
-
-"@nx/nx-linux-x64-gnu@24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/nx-linux-x64-gnu/-/nx-linux-x64-gnu-24.0.7.tgz#889b684c7283b8ee6557c73e641ae48e08b657cd"
-  integrity sha512-kmEiT8bSf4vy88PZsux0pfWQnq6tCkMq0GQlH/Q41Jb5ATJJskNZzqlq4aaT/ObUvgMs36E00Ci5UwuMmDrDxQ==
 
 "@nx/nx-linux-x64-gnu@24.1.0":
   version "24.1.0"
   resolved "https://registry.yarnpkg.com/@nx/nx-linux-x64-gnu/-/nx-linux-x64-gnu-24.1.0.tgz#cd10ac7f899d79cede9754ddfdefe00904358bbf"
   integrity sha512-dQqoaHF6H5yuoTpGqJQWTkExrf8mDFbwHY1cwvEt4n3aGD4yd4piPupfAlAf3j2iSYN/zcnHOvyyRk7z29PbOA==
 
-"@nx/nx-linux-x64-musl@24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/nx-linux-x64-musl/-/nx-linux-x64-musl-24.0.7.tgz#6d3a5d27a0d73b18f3f6df956c9fb1cf3b72f0f4"
-  integrity sha512-gl8nV5asXyttMMLPQWImXvn7xkCvWL+ZVnTa3iaDUqAodo+UtR8SbvwTepFYGkbdBgSBS/tIbK2E+0X+ulvl7Q==
-
 "@nx/nx-linux-x64-musl@24.1.0":
   version "24.1.0"
   resolved "https://registry.yarnpkg.com/@nx/nx-linux-x64-musl/-/nx-linux-x64-musl-24.1.0.tgz#024402f8c1088eeadeea12c9c6f36e1c3a49852d"
   integrity sha512-L3U394OPyyRxyHCovlC18pJZoakIG1dZOkdunVaThkeDyjo3By4eH89AHG/HV0C04zGrW34qYWLP+M69ZQeNWQ==
-
-"@nx/nx-win32-arm64-msvc@24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/nx-win32-arm64-msvc/-/nx-win32-arm64-msvc-24.0.7.tgz#452439562875221ffe3c3e3daba312afa9502890"
-  integrity sha512-2489dGJVqP64nyi94mNTVZXbAWirRUEJ2Rjw3EmmRgXsTw0Um0LEUg39fT29lWv/kUlZnqmp2Isk2dV13XlqOg==
 
 "@nx/nx-win32-arm64-msvc@24.1.0":
   version "24.1.0"
   resolved "https://registry.yarnpkg.com/@nx/nx-win32-arm64-msvc/-/nx-win32-arm64-msvc-24.1.0.tgz#6e73ca167ceb0cb23167e1177be6383249620b05"
   integrity sha512-As4h0dip4eqZzHUSGYE1ekmmZMoG7kYyjA1G3qlT1DHTxrEzWhP4sh0VlRKyjo8AdRhWgZg+Wmr+tnVcHiuRaQ==
 
-"@nx/nx-win32-x64-msvc@24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/nx-win32-x64-msvc/-/nx-win32-x64-msvc-24.0.7.tgz#537668f97cd3e6c7880df0cefdf3fd81274e3d10"
-  integrity sha512-T/+WDXqESjYFqfHixziPbFnC7PnplsTg7z3yqw0Akr9PHjmDXcNi0kVdJ8Xh0CcGwiI2UVGUE51xII7jUSK2LA==
-
 "@nx/nx-win32-x64-msvc@24.1.0":
   version "24.1.0"
   resolved "https://registry.yarnpkg.com/@nx/nx-win32-x64-msvc/-/nx-win32-x64-msvc-24.1.0.tgz#75859ff33ee177f0017603799620375bcb223e35"
   integrity sha512-EA0XlQKYiiTrlCJh8qim0KJsTOubNfe7L+qM81YuORoTmGwFjeQYRUSloUlgX6sNmS10Syx1L62UQUNCq5zSDA==
 
-"@nx/workspace@24.0.7":
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/@nx/workspace/-/workspace-24.0.7.tgz#f6682d340fdec703a30e0973f42a42ab678f6c71"
-  integrity sha512-YknCk1blK6eC0TFOsMUX82WMkxq6ebq+yuf7iZ9WswMcHUuhAq1q8yFLYbVQed/X/7KTbTwzlDJjJWJKeo/lZg==
+"@nx/workspace@24.1.0":
+  version "24.1.0"
+  resolved "https://registry.yarnpkg.com/@nx/workspace/-/workspace-24.1.0.tgz#64135e4bd1b80492930f25ef32c1b3937865b988"
+  integrity sha512-R2pviTuczkhskBPzp1knHTeaThm5knV9hXaAWNnKJ1fYxfemmZfusRSAVX9dIxxk1Y8SHRKV1m72Uc6DNTyIMw==
   dependencies:
-    "@nx/devkit" "24.0.7"
+    "@nx/devkit" "24.1.0"
     "@zkochan/js-yaml" "0.0.7"
     chalk "^4.1.0"
-    nx "24.0.7"
+    nx "24.1.0"
     picomatch "^4.0.7"
     semver "^7.6.3"
     tslib "^2.3.0"
@@ -2525,6 +2470,15 @@
     "@typescript-eslint/visitor-keys" "8.74.0"
     debug "^4.4.3"
 
+"@typescript-eslint/project-service@8.73.0":
+  version "8.73.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/project-service/-/project-service-8.73.0.tgz#cea2f3cf6dd2b32add1dfe513f3433d210947eb1"
+  integrity sha512-/pEf8Rc4Mjk+qJnY0uO1+Gadeal8uv50xpuic+srG2vIVatA0XxvWMUeMtFvs6OCHqftiQ7/+qH4aehG5stzIA==
+  dependencies:
+    "@typescript-eslint/tsconfig-utils" "^8.73.0"
+    "@typescript-eslint/types" "^8.73.0"
+    debug "^4.4.3"
+
 "@typescript-eslint/project-service@8.74.0":
   version "8.74.0"
   resolved "https://registry.yarnpkg.com/@typescript-eslint/project-service/-/project-service-8.74.0.tgz#cc8aa21c94f2c43040a50b750f4bb0c698d6f814"
@@ -2534,6 +2488,14 @@
     "@typescript-eslint/types" "^8.74.0"
     debug "^4.4.3"
 
+"@typescript-eslint/scope-manager@8.73.0":
+  version "8.73.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/scope-manager/-/scope-manager-8.73.0.tgz#447b2f20517b55750cc33828ed74b26baec03484"
+  integrity sha512-/TjD738Iq2rzj5z0ixVOi+TsvgjAzZPLPaH1yWdDBytR/HTR5gMpyYWZeCe5WTQZLwk3ho8AV7U3muoQCRtXBQ==
+  dependencies:
+    "@typescript-eslint/types" "8.73.0"
+    "@typescript-eslint/visitor-keys" "8.73.0"
+
 "@typescript-eslint/scope-manager@8.74.0":
   version "8.74.0"
   resolved "https://registry.yarnpkg.com/@typescript-eslint/scope-manager/-/scope-manager-8.74.0.tgz#bcda0d13d06d9e97e2c431062c8919c3e8ad61c5"
@@ -2542,12 +2504,17 @@
     "@typescript-eslint/types" "8.74.0"
     "@typescript-eslint/visitor-keys" "8.74.0"
 
-"@typescript-eslint/tsconfig-utils@8.74.0", "@typescript-eslint/tsconfig-utils@^8.74.0":
+"@typescript-eslint/tsconfig-utils@8.73.0":
+  version "8.73.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.73.0.tgz#72e40e4c694064b5e9c660fb839fdb7e9e26a266"
+  integrity sha512-lmtCFOfYaJfpqZywGuXi4FpNtE+NQ+YLe3T0K9rtEDcW8ZuGWvfI++pj8r05sYMI8vWT2CYK4rWyedmD6Rp4og==
+
+"@typescript-eslint/tsconfig-utils@8.74.0", "@typescript-eslint/tsconfig-utils@^8.73.0", "@typescript-eslint/tsconfig-utils@^8.74.0":
   version "8.74.0"
   resolved "https://registry.yarnpkg.com/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.74.0.tgz#bba10080a0068d0a9113cb13debb9c24451a36e4"
   integrity sha512-p07wAuaS6BjCYgOSXKJi4YhvTnAf7fiG37e9THcpnYaQEt2QiTTYZWKwUFNgeRiywiMudazhzgddAirZ0GgHtQ==
 
-"@typescript-eslint/type-utils@8.74.0", "@typescript-eslint/type-utils@^8.0.0":
+"@typescript-eslint/type-utils@8.74.0", "@typescript-eslint/type-utils@^8.58.0":
   version "8.74.0"
   resolved "https://registry.yarnpkg.com/@typescript-eslint/type-utils/-/type-utils-8.74.0.tgz#069f4f119c44e2228052333974ebfcbd5fb0475f"
   integrity sha512-CV3Y3la8l3F9ANfxcfpgSSiQgJTe4IeLEoZV4O/gcW86Ugp8X6SKiQ0vm+QegXaRIbbDMokZZSF3A1CgiU/kPw==
@@ -2558,10 +2525,30 @@
     debug "^4.4.3"
     ts-api-utils "^2.5.0"
 
-"@typescript-eslint/types@8.74.0", "@typescript-eslint/types@^8.74.0":
+"@typescript-eslint/types@8.73.0":
+  version "8.73.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/types/-/types-8.73.0.tgz#785586de1325a973b24e4e762bcd0093b248a2a7"
+  integrity sha512-O/1ytYzflF16QDKXx4/qOXg1IuZp+n7hr9t+S0nv7N/2Tl8rJiNCshztV1gcSUvHbPtoX3+zmNbtSAyVbzxVfw==
+
+"@typescript-eslint/types@8.74.0", "@typescript-eslint/types@^8.73.0", "@typescript-eslint/types@^8.74.0":
   version "8.74.0"
   resolved "https://registry.yarnpkg.com/@typescript-eslint/types/-/types-8.74.0.tgz#db010a2b419d9a57717eda8d97eafea0cad3ae97"
   integrity sha512-MpnMrJCVNpP1iVL8NiHkQZgQqIMBH5ewDGUPBh1pqQXwFtMFjsl1M03QcYPXmv6stCKEiF0PN7CGbU1ZbXFzEA==
+
+"@typescript-eslint/typescript-estree@8.73.0":
+  version "8.73.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/typescript-estree/-/typescript-estree-8.73.0.tgz#3aba5f6fde4f902c5abb0dce73b4326dd237deb0"
+  integrity sha512-InjlBkSdWceIwIBWSwS3ENUp+i0O02PGX3Zv2wnihWJC1WDVGvG7mTHuf8b57uAaITj94d6tRPDH+sUEtXdRQQ==
+  dependencies:
+    "@typescript-eslint/project-service" "8.73.0"
+    "@typescript-eslint/tsconfig-utils" "8.73.0"
+    "@typescript-eslint/types" "8.73.0"
+    "@typescript-eslint/visitor-keys" "8.73.0"
+    debug "^4.4.3"
+    minimatch "^11.0.1"
+    semver "^7.7.3"
+    tinyglobby "^0.2.15"
+    ts-api-utils "^2.5.0"
 
 "@typescript-eslint/typescript-estree@8.74.0":
   version "8.74.0"
@@ -2578,7 +2565,17 @@
     tinyglobby "^0.2.15"
     ts-api-utils "^2.5.0"
 
-"@typescript-eslint/utils@8.74.0", "@typescript-eslint/utils@^8.0.0":
+"@typescript-eslint/utils@8.73.0":
+  version "8.73.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/utils/-/utils-8.73.0.tgz#566a437a6a9492fd81b58a169bb7114bdf205639"
+  integrity sha512-j2SVJJvVkXdUL0WcEzo4vEH1mO1vIi8KlVukcYA2MgMZvYN2LlZR4PmsW+GTSxSW24j6Q/EP7+MOifLtg5hmsA==
+  dependencies:
+    "@eslint-community/eslint-utils" "^4.9.1"
+    "@typescript-eslint/scope-manager" "8.73.0"
+    "@typescript-eslint/types" "8.73.0"
+    "@typescript-eslint/typescript-estree" "8.73.0"
+
+"@typescript-eslint/utils@8.74.0":
   version "8.74.0"
   resolved "https://registry.yarnpkg.com/@typescript-eslint/utils/-/utils-8.74.0.tgz#1702ab33b301e81530607b538b7358cb71007295"
   integrity sha512-IpWXPxXXomzxyTcvjhZJexgdvtTR1TooLAPpuxzaGqQ8BHll1lf4Ysp/BTE/l0U5TJ+x1j7B4bEM8pLRrvY+XA==
@@ -2587,6 +2584,14 @@
     "@typescript-eslint/scope-manager" "8.74.0"
     "@typescript-eslint/types" "8.74.0"
     "@typescript-eslint/typescript-estree" "8.74.0"
+
+"@typescript-eslint/visitor-keys@8.73.0":
+  version "8.73.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/visitor-keys/-/visitor-keys-8.73.0.tgz#b5e802c5f300cf7768ddb3c7e46bd7013744e57c"
+  integrity sha512-k4lsFVpRZICbltkIEEH4hZRkwXkqDF1GHBpClKQOHQY+RkoZAAuyc1ci3I6p+CB6v3U4jaHIUshc4RzzQXZWLg==
+  dependencies:
+    "@typescript-eslint/types" "8.73.0"
+    eslint-visitor-keys "^5.0.0"
 
 "@typescript-eslint/visitor-keys@8.74.0":
   version "8.74.0"
@@ -4725,113 +4730,7 @@ npm-run-path@4.0.1, npm-run-path@^4.0.1:
   dependencies:
     path-key "^3.0.0"
 
-nx@24.0.7:
-  version "24.0.7"
-  resolved "https://registry.yarnpkg.com/nx/-/nx-24.0.7.tgz#ee5e8fe124516c6fb4951a6b266858257ebe50b8"
-  integrity sha512-BLhKb5XeQ9Hq/WZ7AFdLqWeXWlisbCubI5eM2Oiu4Qg1ah6usulBJQl+MXQpzVeYrJAABO2LxbdHLV6G+U7TNw==
-  dependencies:
-    "@clack/core" "1.4.3"
-    "@clack/prompts" "1.7.0"
-    "@emnapi/core" "1.4.5"
-    "@emnapi/runtime" "1.4.5"
-    "@emnapi/wasi-threads" "1.0.4"
-    "@isaacs/nonrecursive-glob-match" "1.1.0"
-    "@jest/diff-sequences" "30.0.1"
-    "@napi-rs/wasm-runtime" "0.2.4"
-    "@tybys/wasm-util" "0.9.0"
-    "@yarnpkg/lockfile" "1.1.0"
-    "@zkochan/js-yaml" "0.0.7"
-    ansi-regex "5.0.1"
-    ansi-styles "4.3.0"
-    argparse "2.0.1"
-    balanced-match "4.0.3"
-    base64-js "1.5.1"
-    bl "4.1.0"
-    brace-expansion "5.0.12"
-    buffer "5.7.1"
-    chalk "4.1.2"
-    cli-cursor "3.1.0"
-    cli-spinners "2.6.1"
-    cliui "8.0.1"
-    clone "1.0.4"
-    color-convert "2.0.1"
-    color-name "1.1.4"
-    defaults "1.0.4"
-    dotenv "16.4.7"
-    dotenv-expand "12.0.3"
-    ejs "5.0.1"
-    emoji-regex "8.0.0"
-    end-of-stream "1.4.5"
-    escalade "3.2.0"
-    escape-string-regexp "1.0.5"
-    fast-string-truncated-width "3.0.3"
-    fast-string-width "3.0.2"
-    fast-wrap-ansi "0.2.0"
-    figures "3.2.0"
-    fs-constants "1.0.0"
-    get-caller-file "2.0.5"
-    has-flag "4.0.0"
-    ieee754 "1.2.1"
-    ignore "7.0.12"
-    inherits "2.0.4"
-    is-fullwidth-code-point "3.0.0"
-    is-interactive "1.0.0"
-    is-unicode-supported "0.1.0"
-    isexe "2.0.0"
-    json5 "2.2.3"
-    jsonc-parser "3.3.1"
-    lines-and-columns "2.0.3"
-    log-symbols "4.1.0"
-    mimic-fn "2.1.0"
-    minimatch "11.0.8"
-    minimist "1.2.8"
-    npm-run-path "4.0.1"
-    once "1.4.0"
-    onetime "5.1.2"
-    ora "5.4.1"
-    path-key "3.1.1"
-    picocolors "1.1.1"
-    readable-stream "3.6.2"
-    require-directory "2.1.1"
-    resolve.exports "2.0.3"
-    restore-cursor "3.1.0"
-    safe-buffer "5.2.1"
-    semver "7.8.5"
-    signal-exit "3.0.7"
-    sisteransi "1.0.5"
-    smol-toml "1.9.0"
-    string-width "4.2.3"
-    string_decoder "1.3.0"
-    strip-ansi "6.0.1"
-    strip-bom "3.0.0"
-    supports-color "7.2.0"
-    tar-stream "2.2.0"
-    tmp "0.2.7"
-    tsconfig-paths "4.2.0"
-    tslib "2.8.1"
-    undici "7.30.1"
-    util-deprecate "1.0.2"
-    wcwidth "1.0.1"
-    which "3.0.1"
-    wrap-ansi "7.0.0"
-    wrappy "1.0.2"
-    y18n "5.0.8"
-    yaml "2.9.0"
-    yargs "17.7.2"
-    yargs-parser "21.1.1"
-  optionalDependencies:
-    "@nx/nx-darwin-arm64" "24.0.7"
-    "@nx/nx-darwin-x64" "24.0.7"
-    "@nx/nx-freebsd-x64" "24.0.7"
-    "@nx/nx-linux-arm-gnueabihf" "24.0.7"
-    "@nx/nx-linux-arm64-gnu" "24.0.7"
-    "@nx/nx-linux-arm64-musl" "24.0.7"
-    "@nx/nx-linux-x64-gnu" "24.0.7"
-    "@nx/nx-linux-x64-musl" "24.0.7"
-    "@nx/nx-win32-arm64-msvc" "24.0.7"
-    "@nx/nx-win32-x64-msvc" "24.0.7"
-
-nx@^24.0.7:
+nx@24.1.0, nx@^24.0.7:
   version "24.1.0"
   resolved "https://registry.yarnpkg.com/nx/-/nx-24.1.0.tgz#eee9154e69871fd6757f26fc990f75a5eca79d7d"
   integrity sha512-Ny7DJFI2yJhk86qcPoxqfRimD8FmBcrv6mCLTMPEV0yLfm2+bJazmldHaxKZWNMQmxsJG3bam0ByIHLpNM8OiA==
